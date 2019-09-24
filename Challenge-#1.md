@@ -1,4 +1,6 @@
-## Import self-signed certificate in order to access Kyma
+## Accessing the GUI
+
+In order to access Kyma GUI you need to import self-signed certificates
 
 ### Linux (Ubuntu)
 1. Install libnss3-tools
