@@ -7,8 +7,8 @@ Prerequisites:
 
 ### Cluster Info
 
-**Cluster url:** _{TO_BE_PROVIDED}_
+**Cluster url:** https://console.35.195.211.188.xip.io
 
 **Username:** admin@kyma.cx
 
-**Passoword:** _{TO_BE_PROVIDED}_
+**Passoword:** F1zbyRDRFahF
