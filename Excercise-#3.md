@@ -8,7 +8,7 @@ In order to deploy your own apps to your namespace with weave flux you will need
 
 2. Create your own copy of `template-conf-app.yaml` in the `cluster-config` folder
 
-3. Replace `[prefix]` with name of the namespace you have create previously (check `test-conf-app.yaml`)
+3. Replace `[github_username]` with name of the namespace you have create previously (check `test-conf-app.yaml`)
 
 4. Push your configuration to enable flux deployment in your namespace
 
