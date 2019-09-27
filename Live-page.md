@@ -1,8 +1,10 @@
+
+```
 tmpfile=$(mktemp /tmp/temp-cert.XXXXXX) \
     && pbpaste > $tmpfile \
     && sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain $tmpfile \
     && rm $tmpfile
-
+```
 ```
 -----BEGIN CERTIFICATE-----
 MIIE4jCCAs2gAwIBAgIJAIhobjlyU1U/MA0GCSqGSIb3DQEBCwUAMCAxHjAcBgNV
